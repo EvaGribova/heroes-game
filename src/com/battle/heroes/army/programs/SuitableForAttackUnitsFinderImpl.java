@@ -1,4 +1,4 @@
-package programs;
+package com.battle.heroes.army.programs;
 
 import com.battle.heroes.army.Unit;
 import com.battle.heroes.army.programs.SuitableForAttackUnitsFinder;
